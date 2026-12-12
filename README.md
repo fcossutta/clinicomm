@@ -35,7 +35,7 @@ Cada versão inclui o guia «Como usar» em PDF. O mesmo guia está disponível 
 
 ## Dados e responsabilidade
 
-- Os dados ficam guardados numa base cifrada, no próprio computador. Não há servidor externo nem serviço na nuvem.
+- Os dados ficam guardados numa base cifrada, no próprio computador, na pasta `%LOCALAPPDATA%\ClinicoMM`. Não há servidor externo nem serviço na nuvem.
 - Nenhum dado sai do computador sem uma acção do utilizador.
 - A aplicação não é um dispositivo médico. Não faz diagnósticos, não recomenda tratamentos e não substitui o juízo clínico. Confirme sempre a informação no sistema de origem.
 - Esta é uma versão de teste (alfa) e pode conter erros. Destina-se a profissionais de saúde autorizados, para os utentes ao seu cuidado.
@@ -45,10 +45,8 @@ Cada versão inclui o guia «Como usar» em PDF. O mesmo guia está disponível 
 As notas de cada versão indicam o SHA-256 do `.exe`. Para o confirmar, no PowerShell:
 
 ```powershell
-Get-FileHash .\ClinicoAssist_v*.exe -Algorithm SHA256
+Get-FileHash .\ClinicoMM_v*.exe -Algorithm SHA256
 ```
-
-O nome do ficheiro começa por `ClinicoAssist`, o nome interno da aplicação. Mantém-se assim para que as versões novas continuem a usar os dados já guardados.
 
 ## Contacto
 
